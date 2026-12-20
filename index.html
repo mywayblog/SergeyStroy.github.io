@@ -2,110 +2,92 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Личный архив и портфолио геодезиста.">
-  <title>GEO / Личный архив геодезиста</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Сергей Строй — геодезист. Полевые работы, исполнительные схемы, 3D-модели в Autodesk Revit и контакты.">
+  <meta name="theme-color" content="#f5f7fa">
+  <title>Сергей Строй — Геодезист</title>
+  <link rel="stylesheet" href="styles.css?v=20261220-5">
 </head>
-<body>
+<body id="top">
   <header class="topbar">
-    <a class="brand" href="#top" id="siteBrand">GEO / PERSONAL ARCHIVE</a>
-    <div class="coordinates" id="siteCoordinates">55°45′21″ N / 37°37′04″ E</div>
-  </header>
-
-  <main id="top">
-    <section class="hero section-grid">
-      <div class="hero-main">
-        <div class="eyebrow"><span id="eyebrowLeft"></span><span id="eyebrowRight"></span></div>
-
-        <div class="hero-title-wrap">
-          <h1 id="heroTitle"></h1>
-          <p class="hero-copy" id="heroDescription"></p>
-        </div>
-
-        <div class="hero-lower" id="about">
-          <div class="hero-about">
-            <span class="micro-label" id="aboutLabel"></span>
-            <p id="aboutText"></p>
-          </div>
-
-          <div class="hero-contacts" id="contact" aria-label="Контакты">
-            <span class="micro-label" id="contactsLabel"></span>
-            <div class="contact-mini-grid" id="contactsGrid"></div>
-          </div>
-
-          <div class="level-line"><span id="levelLeft"></span><i></i><span id="levelRight"></span></div>
-        </div>
-      </div>
-
-      <aside class="hero-index" aria-label="Направления работ">
-        <div class="index-head"><span id="directionsTitle"></span><span id="directionsRange"></span></div>
-        <ol id="directionsList"></ol>
-        <a class="index-link" href="#archive" id="directionsArchiveLink"></a>
-      </aside>
-    </section>
-
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track" id="tickerTrack"></div>
+    <div class="topbar-inner">
+      <a class="brand" href="#top"><span id="profileName">Сергей Строй</span><span id="profileRole">Геодезист</span></a>
+      <nav aria-label="Навигация">
+        <a href="#about">О себе</a>
+        <a href="#contact">Контакты</a>
+      </nav>
     </div>
-
-    <section class="block expertise-block" id="expertise">
-      <header class="block-head">
-        <span class="mega-number" id="expertiseNumber"></span>
-        <div><span class="kicker" id="expertiseKicker"></span><h2 id="expertiseTitle"></h2></div>
-        <p id="expertiseDescription"></p>
-      </header>
-
-      <div class="expertise-layout">
-        <div class="expertise-column">
-          <div class="subhead"><span id="skillsCode"></span><h3 id="skillsTitle"></h3></div>
-          <div class="skills-grid skills-grid-compact" id="skillsGrid"></div>
-        </div>
-
-        <div class="expertise-column instruments-column">
-          <div class="subhead"><span id="instrumentsCode"></span><h3 id="instrumentsTitle"></h3></div>
-          <div class="instrument-list instrument-list-compact" id="instrumentsList"></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="block archive-block" id="archive">
-      <header class="block-head">
-        <span class="mega-number" id="archiveNumber"></span>
-        <div><span class="kicker" id="archiveKicker"></span><h2 id="archiveTitle"></h2></div>
-        <p id="archiveDescription"></p>
-      </header>
-      <div class="filter-row" id="filterRow" aria-label="Фильтр архива"></div>
+  </header>
+  <main class="layout">
+    <div id="featured"></div>
+    <aside class="profile" aria-label="Информация обо мне">
+      <section id="about">
+        <h2>О себе</h2>
+        <p id="aboutText"></p>
+      </section>
+      <section>
+        <h2>Навыки</h2>
+        <ul class="plain-list" id="skillsList"></ul>
+      </section>
+      <section>
+        <h2>Работал с приборами</h2>
+        <dl class="instrument-list" id="instrumentsList"></dl>
+        <h2 class="software-heading">Рабочий софт</h2>
+        <ul class="plain-list" id="softwareList"></ul>
+        <a class="useful-link" id="usefulLink" target="_blank" rel="noopener noreferrer"></a>
+      </section>
+      <section id="contact">
+        <h2>Контакты</h2>
+        <div class="contacts" id="contactsGrid"></div>
+      </section>
+    </aside>
+    <div class="work-feed" id="archive" aria-label="Фотографии рабочих задач">
       <div class="project-grid" id="projectGrid"></div>
-    </section>
-
-    <footer class="site-footer">
-      <span id="footerBrand"></span>
-      <span>© <span id="year"></span></span>
-      <div class="footer-links" id="footerLinks"></div>
-    <!-- Yandex.Metrika informer -->
-<a href="https://metrika.yandex.ru/stat/?id=112303987&amp;from=informer" target="_blank" rel="nofollow">
-    <img src="https://informer.yandex.ru/informer/112303987/3_1_FFFFFFFF_EFEFEFFF_0_uniques"
-         style="width:88px; height:31px; border:0;"
-         alt="Яндекс.Метрика"
-         title="Яндекс.Метрика: данные за сегодня (просмотры, визиты и уникальные посетители)"
-        />
-</a>
-<script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=112303987', 'ym');
-
-    ym(112303987, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/112303987" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-    </footer>
+    </div>
   </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> Сергей Строй</span>
+      <a href="#top">Наверх ↑</a>
+      <a href="https://metrika.yandex.ru/stat/?id=112303987&amp;from=informer" target="_blank" rel="nofollow noopener">
+        <img src="https://informer.yandex.ru/informer/112303987/3_1_FFFFFFFF_EFEFEFFF_0_uniques" width="88" height="31" alt="Яндекс.Метрика" loading="lazy">
+      </a>
+    </div>
+  </footer>
 
-  <script src="content.js"></script>
-  <script src="script.js"></script>
+  <dialog class="viewer" id="viewer" aria-label="Просмотр фотографии">
+    <div class="viewer-toolbar">
+      <div class="viewer-controls">
+        <button type="button" id="viewerPrev" aria-label="Предыдущая фотография">‹</button>
+        <span id="viewerCount" aria-live="polite"></span>
+        <button type="button" id="viewerNext" aria-label="Следующая фотография">›</button>
+      </div>
+      <div class="viewer-controls">
+        <button type="button" id="zoomOut" aria-label="Уменьшить фото" title="Уменьшить">−</button>
+        <button type="button" id="zoomIn" aria-label="Увеличить фото" title="Увеличить">+</button>
+        <button type="button" id="viewerClose" aria-label="Закрыть фото" title="Закрыть">×</button>
+      </div>
+    </div>
+    <div class="viewer-stage" id="viewerStage">
+      <img id="viewerImage" alt="" draggable="false">
+    </div>
+    <div class="viewer-caption">
+      <span id="viewerTitle"></span>
+      <small id="viewerHint">Листайте свайпом · Увеличивайте двумя пальцами</small>
+    </div>
+  </dialog>
+  <script src="content.js?v=20261220-5"></script>
+  <script src="script.js?v=20261220-5"></script>
+  <!-- Исходный счётчик Яндекс.Метрики сохранён. -->
+  <script>
+    (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r)return;}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a);
+    })(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=112303987','ym');
+    ym(112303987,'init',{ssr:true,webvisor:true,clickmap:true,ecommerce:"dataLayer",referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/112303987" style="position:absolute;left:-9999px" alt=""></div></noscript>
 </body>
 </html>
