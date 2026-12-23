@@ -99,6 +99,34 @@ window.GEO_CONTENT = {
   ],
   "projects": [
     {
+      "title": "Монтаж железобетонных колонн",
+      "location": "Складское помещение",
+      "task": "Растём вверх, за вертикалью следим)))",
+      "images": [
+        "assets/columns-control.webp",
+        "assets/columns-install.webp"
+      ],
+      "coverRatio": "3 / 4"
+    },
+    {
+      "title": "Выставление оконных стоек",
+      "location": "Торговый центр",
+      "task": "Геодезический контроль положения и вертикальности стоек.",
+      "images": [
+        "assets/window-posts.webp"
+      ],
+      "coverRatio": "4 / 3"
+    },
+    {
+      "title": "Установка фундаментных стаканов",
+      "location": "Складское помещение",
+      "task": "Пока одни растут вверх, другие только начинают)))",
+      "images": [
+        "assets/cup.webp"
+      ],
+      "coverRatio": "3 / 4"
+    },
+    {
       "title": "Установка фундаментных блоков и цокольных панелей",
       "location": "КПП",
       "task": "Квест пройден",
@@ -117,6 +145,20 @@ window.GEO_CONTENT = {
         "assets/object-011.png"
       ],
       "coverRatio": "1920 / 1040"
+    },
+    {
+      "title": "Благоустройство",
+      "frameRatio": "1 / 1",
+      "location": "По всей стройке",
+      "task": "Контроль отметок и уклонов, устройство бордюров и озеленение.",
+      "images": [
+        "assets/landscaping-lawn.webp",
+        "assets/object-015.jpg",
+        "assets/object-014.jpg",
+        "assets/object-012.jpg",
+        "assets/object-011.jpg"
+      ],
+      "coverRatio": "4 / 3"
     },
     {
       "title": "Исполнительная документация",
@@ -223,19 +265,6 @@ window.GEO_CONTENT = {
         "assets/object-010.jpg"
       ],
       "coverRatio": "1838 / 1294"
-    },
-    {
-      "title": "Благоустройство",
-      "frameRatio": "1 / 1",
-      "location": "По всей стройке",
-      "task": "Бордюры для заезда и зелёнка",
-      "images": [
-        "assets/object-015.jpg",
-        "assets/object-014.jpg",
-        "assets/object-012.jpg",
-        "assets/object-011.jpg"
-      ],
-      "coverRatio": "2560 / 919"
     }
   ]
 };
